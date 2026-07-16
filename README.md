@@ -17,19 +17,19 @@
 交互式安装：
 
 ```bash
-npx skills add xinlumu1001-max/career-direction-skill
+npx skills add career-direction-lab/career-direction-skill
 ```
 
 为 Codex 全局安装：
 
 ```bash
-npx skills add xinlumu1001-max/career-direction-skill --skill career-direction -g -a codex -y
+npx skills add career-direction-lab/career-direction-skill --skill career-direction -g -a codex -y
 ```
 
 为 Claude Code 全局安装：
 
 ```bash
-npx skills add xinlumu1001-max/career-direction-skill --skill career-direction -g -a claude-code -y
+npx skills add career-direction-lab/career-direction-skill --skill career-direction -g -a claude-code -y
 ```
 
 ## 使用
